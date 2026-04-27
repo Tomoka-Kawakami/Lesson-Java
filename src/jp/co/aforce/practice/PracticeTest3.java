@@ -1,6 +1,7 @@
 package jp.co.aforce.practice;
 
 import java.util.ArrayList;
+import java.util.Collections;
 
 public class PracticeTest3 {
 
@@ -25,6 +26,66 @@ public class PracticeTest3 {
 		//練習問題５
 		System.out.println(employee.get(2));
 
+        System.out.println(); //改行
+        
+		//練習問題６
+        // リスト1の準備
+        ArrayList<Integer> list1 = new ArrayList<>();
+        list1.add(10);
+        list1.add(15);
+        list1.add(16);
+        list1.add(19);
+
+        // リスト2の準備
+        ArrayList<Integer> list2 = new ArrayList<>();
+        list2.add(11);
+        list2.add(12);
+        list2.add(18);
+        list2.add(20);
+
+        // 1. 統合
+        list1.addAll(list2);
+
+        // 2. 昇順に並び替え
+        Collections.sort(list1);
+
+        // 3. 拡張for文で出力
+        for (Integer num : list1) {
+            System.out.println(num);
+        }
+        
+        System.out.println(); //改行
+
+        //練習問題７
+        // 問題7のリスト
+        ArrayList<Integer> list3 = new ArrayList<>();
+        list3.add(13); list3.add(14); list3.add(17); list3.add(21);
+
+        int i = 0; // list1用のインデックス
+        int j = 0; // list3用のインデックス
+
+        // 両方のリストに要素が残っている間、小さい方を優先して出力
+        while (i < list1.size() && j < list3.size()) {
+            if (list1.get(i) <= list3.get(j)) {
+                System.out.println(list1.get(i));
+                i++;
+            } else {
+                System.out.println(list3.get(j));
+                j++;
+            }
+        }
+
+        // list1に残りがある場合に出力
+        while (i < list1.size()) {
+            System.out.println(list1.get(i));
+            i++;
+        }
+
+        // list3に残りがある場合に出力
+        while (j < list3.size()) {
+            System.out.println(list3.get(j));
+            j++;
+        }
 	}
 
 }
