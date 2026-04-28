@@ -10,8 +10,9 @@ public class PracticeTest1 {
 		System.out.println("x=" + x);
 
 		//練習問題4
-		int y = 13, z = 17;
-		System.out.println("x=" + y + " y=" + z);
+		int y = 13;
+		int z = 17;
+		System.out.println("y=" + y + " z=" + z);
 
 		//練習問題5
 		int total = y + z;
